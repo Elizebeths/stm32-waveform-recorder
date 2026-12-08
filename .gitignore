@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# STM32CubeIDE / Keil MDK / CMake / ARM GCC build outputs
+firmware/stm32/Debug/
+firmware/stm32/Release/
+firmware/stm32/build/
+firmware/stm32/Listings/
+firmware/stm32/Objects/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.crf
+*.axf
+*.dep
+*.uvguix.*
+*.uvoptx.bak
+
+# ESP-IDF / PlatformIO / Arduino build outputs
+firmware/esp32s3/build/
+firmware/esp32s3/.pio/
+sdkconfig.old
+
+# Python host tools
+host/__pycache__/
+host/.venv/
+host/venv/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Temporary capture scratch files (keep verified samples under data/)
+*.tmp
+*.bak
